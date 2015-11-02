@@ -5,7 +5,7 @@ Please follow the directions very carefully before doing anything. Note: you mus
 ***IF YOU ARE RUNNING OSX 10.11 EL CAPITAN AND ABOVE, START IN THE EL CAPITAN SECTION FIRST. IF YOU ARE RUNNING 10.10 YOSEMITE, COMPLETE STEPS 1-8 BELOW.***
  
 1.	Go into System Preferences, then Security and Privacy, and in the General tab, make sure that Allow apps downloaded from is set to anywhere. You have to click on the lock in the bottom left hand corner and enter your password if you need to change it.
-2.	Download the file deltainstall.command and save it to the desktop.
+2.	Download the file [deltainstall.command here](https://cdn.rawgit.com/jteske54/deltainstall/master/deltainstall.command) and save it to the desktop.
 3.	Open up terminal by going into your Applications folder, then the Utilities folder, then Terminal.
 4.	Copy and paste the next line into the terminal window and hit enter:
 	
